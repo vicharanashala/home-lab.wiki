@@ -1,1 +1,1 @@
-we are currently building our repo please commit and help use build my repo well i am building this repo but if you people join then it is we are building a app but till then i am building my app
+we are currently building our repo please commit and help us build my repo well i am building this repo but if you people join then it is we are building a app but till then i am building my app
